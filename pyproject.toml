@@ -1,0 +1,17 @@
+[project]
+name = "synne-coure06-new-homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Synne Masdal", email = "synne.masdal@edu.em-lyon.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+synne-coure06-new-homework = "synne_coure06_new_homework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
