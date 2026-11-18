@@ -3,15 +3,34 @@
     "jupyter.interactiveWindow.cellMarker.codeRegex": "^# COMMAND ----------|^# Databricks notebook source|^(#\\s*%%|#\\s*\\<codecell\\>|#\\s*In\\[\\d*?\\]|#\\s*In\\[ \\])",
     "jupyter.interactiveWindow.cellMarker.default": "# %%",
 
-    // --- Visual identity (purple) ---
+    // --- Visual identity (yellow and burgundy) ---
     "workbench.colorCustomizations": {
-        "activityBar.background": "#5B3A9E",
-        "activityBar.foreground": "#ffffff",
-        "activityBar.inactiveForeground": "#ffffff99",
-        "titleBar.activeBackground": "#5B3A9E",
-        "titleBar.activeForeground": "#ffffff",
-        "titleBar.inactiveBackground": "#5B3A9E",
-        "titleBar.inactiveForeground": "#ffffff99"
+        "activityBar.background": "#800020",
+        "activityBar.foreground": "#FFD700",
+        "activityBar.inactiveForeground": "#FFD70099",
+        "activityBar.activeBorder": "#FFD700",
+        "activityBarBadge.background": "#FFD700",
+        "activityBarBadge.foreground": "#800020",
+        "titleBar.activeBackground": "#800020",
+        "titleBar.activeForeground": "#FFD700",
+        "titleBar.inactiveBackground": "#5A0018",
+        "titleBar.inactiveForeground": "#FFD70099",
+        "statusBar.background": "#800020",
+        "statusBar.foreground": "#FFD700",
+        "statusBar.debuggingBackground": "#5A0018",
+        "statusBar.debuggingForeground": "#FFD700",
+        "statusBar.noFolderBackground": "#800020",
+        "statusBar.noFolderForeground": "#FFD700",
+        "tab.activeBorder": "#FFD700",
+        "tab.activeBorderTop": "#FFD700",
+        "panelTitle.activeBorder": "#FFD700",
+        "panelTitle.activeForeground": "#800020",
+        "list.activeSelectionForeground": "#800020",
+        "list.activeSelectionBackground": "#FFD700",
+        "list.inactiveSelectionForeground": "#800020",
+        "list.inactiveSelectionBackground": "#FFD700CC",
+        "selection.background": "#FFD70099",
+        "editorGroupHeader.tabsBorder": "#800020"
     },
 
     // --- Python ---
