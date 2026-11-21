@@ -54,7 +54,8 @@ print("5. Make a general statistical description of all the dataset")
 print(total_sales.describe())
 # **Business questions from the operational team:**
 print("1. How many orders do we have ?")
-print(total_sales["Order ID"].nunique())
+total_orders = total_sales["Order ID"].nunique()
+print(total_orders)
 print("2. What is the total sales amount ?")
 print(total_sales["total sales"].sum())
 print("3. Who is the top 3 customers that makes the most purchases (order count)")
@@ -72,4 +73,36 @@ print(
     "5. How much does the total Sales for France represent compare to the total global Sales"
 )
 global_total_sale = total_sales["total sales"].sum()
-print(france_total_sale / global_total_sale * 100)
+ratio_sales_france = france_total_sale / global_total_sale * 100
+print(ratio_sales_france)
+
+dict_question_1 = {
+    "Number of lines in Sales_MedicStore_part1": sales_MS1.shape[0],
+    "Number of columns in Sales_MedicStore_part1": sales_MS1.shape[1],
+    "Number of lines in Sales_MedicStore_part2": sales_MS2.shape[0],
+    "Number of columns in Sales_MedicStore_part2": sales_MS2.shape[1],
+    "Number of lines in Mapping": mapping.shape[0],
+    "Number of columns in Mapping": mapping.shape[1],
+    "Number of lines in final dataset": total_sales.shape[0],
+    "Number of columns in final dataset": total_sales.shape[1],
+}
+
+df_question_1 = pd.DataFrame(
+    list(dict_question_1.items()), columns=["Question", "Answer"]
+)
+df_question_1.to_excel("data/question_1.xlsx")
+question_5 = total_sales.describe()
+question_5.to_excel("data/question_5.xlsx")
+dict_business_analysis = {
+    "how many lines are in Sales_MedicStore_part1.csv": sales_MS1.shape[0],
+    "how many lines are in Sales_MedicStore_part2.csv": sales_MS2.shape[0],
+    "how many lines are in Mapping.xlsx": mapping.shape[0],
+    "how many orders do we have": total_sales["Order ID"].nunique(),
+    "what is the total sales amount": global_total_sale,
+    "What is the total Sales for France": france_total_sale,
+    "How much does the total Sales for France represent compare to the total global Sales": ratio_sales_france,
+}
+df_business_analysis = pd.DataFrame(
+    list(dict_business_analysis.items()), columns=["Question", "Answer"]
+)
+df_business_analysis.to_excel("data/business_analysis.xlsx")

@@ -19,3 +19,17 @@ final_patient_report = pd.merge(
 )
 final_patient_report = final_patient_report.drop(columns=["dept_code"])
 print(final_patient_report.columns)
+final_patient_report.to_excel("data/final_patient_report.xlsx")
+# Next you need to make the graphs
+import matplotlib.pyplot as plt
+
+final_patient_report["sex"].value_counts().plot(kind="bar")
+plt.title("Number of visits by genders")
+plt.xlabel("Geneder")
+plt.ylabel("Number of visits")
+plt.show()
+final_patient_report["Department_Name"].value_counts().plot(kind="bar")
+plt.title("Number of visits per deprartment")
+plt.xlabel("Department")
+plt.ylabel("Number of visits")
+plt.show()
